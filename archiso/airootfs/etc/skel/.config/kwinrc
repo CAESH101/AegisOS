@@ -1,0 +1,10 @@
+[org.kde.kdecoration2]
+library=org.kde.breeze
+theme=Breeze
+
+[Wayland]
+EnablePrimarySelection=true
+VirtualKeyboardEnabled=false
+
+[Compositing]
+AllowTearing=true

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Install Aegis OS
+GenericName=System Installer
+Comment=Install Aegis OS to your disk
+Exec=pkexec calamares
+Icon=/etc/calamares/branding/aegis/logo.png
+Terminal=false
+Categories=System;
+StartupNotify=true

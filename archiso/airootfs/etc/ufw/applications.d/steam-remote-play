@@ -1,0 +1,4 @@
+[Steam Remote Play]
+title=Steam Remote Play (LAN Streaming)
+description=Ports used by Steam Remote Play discovery and local streaming
+ports=27031,27036/udp|27036,27037/tcp

@@ -1,0 +1,33 @@
+componentName: aegis
+
+welcomeStyleCalamares: true
+welcomeExpandingLogo: true
+windowExpanding: normal
+windowSize: 800px,560px
+windowPlacement: center
+
+strings:
+  productName: Aegis OS
+  shortProductName: Aegis OS
+  version: Rolling
+  shortVersion: Rolling
+  versionedName: Aegis OS
+  shortVersionedName: Aegis OS
+  bootloaderEntryName: Aegis OS
+  productUrl: https://github.com/CAESH101/AegisOS
+  supportUrl: https://caesh101.github.io/AegisOS/
+  releaseNotesUrl: https://github.com/CAESH101/AegisOS/releases
+
+images:
+  productLogo: "logo.png"
+  productIcon: "logo.png"
+  productWelcome: "logo.png"
+
+slideshow: "show.qml"
+slideshowAPI: 2
+
+style:
+  SidebarBackground: "#0b0f19"
+  SidebarText: "#e2e8f0"
+  SidebarTextCurrent: "#ffffff"
+  SidebarBackgroundCurrent: "#3b82f6"

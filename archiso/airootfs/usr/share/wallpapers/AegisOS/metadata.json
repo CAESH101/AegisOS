@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Aegis OS"
+            }
+        ],
+        "Id": "AegisOS",
+        "License": "GPL-3.0-only",
+        "Name": "Aegis OS"
+    }
+}

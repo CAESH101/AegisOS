@@ -1,0 +1,10 @@
+work/
+out/
+*.iso
+*.iso.sig
+*.sha256
+
+site/
+.venv/
+__pycache__/
+*.pyc

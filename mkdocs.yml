@@ -1,0 +1,44 @@
+site_name: Aegis OS
+site_url: https://caesh101.github.io/AegisOS/
+repo_url: https://github.com/CAESH101/AegisOS
+repo_name: CAESH101/AegisOS
+copyright: Copyright &copy; Aegis OS Contributors — Licensed under GPL-3.0
+site_description: Performance- and privacy-focused Arch Linux distribution with performance-optimized x86-64-v3 packages, minimal KDE Plasma, and pre-configured Linux gaming.
+
+theme:
+  name: material
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  palette:
+    - scheme: slate
+      primary: black
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: black
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.instant
+    - navigation.sections
+    - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - tables
+
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+  - Configuration: configuration.md
+  - Building & Testing: building.md
